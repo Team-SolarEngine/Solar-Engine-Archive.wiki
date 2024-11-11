@@ -27,6 +27,9 @@ Creates a Backdrop with a Image and store it as the name input in "tag".
 * `xVel - Backdrops's speed on the X-axis`
 * `yVel - Backdrop's speed on the Y-axis`
 
+## Example :
+* ## `addBackdrop("mytag", 'menuBG', 100, 100)`
+
 ## Showcase : 
 ![backdrop](https://github.com/user-attachments/assets/4b987303-1616-4268-9984-e889df1ba2e7)
 

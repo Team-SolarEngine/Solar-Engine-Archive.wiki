@@ -38,3 +38,39 @@ Creates a Backdrop with a Image and store it as the name input in "tag".
 ## removeBackdrop(tag:String)
 Removes the existing backdrop with the name specified in "tag."
 * `tag - The name tag of the backdrop to remove`
+
+***
+# windowSize
+## windowSize(sizeX:Float, sizeY:Float, duration:Float, ease:String)
+Changes Game Window's Size With specific Width, Height ,Duration and Ease.
+* `sizeX - Game Window's X Size (Width)`
+* `sizeY - Game Window's Y Size (Height)`
+* `duration - Speed Of How Fast is Tween is gonna be`
+* `ease - Tween Ease`
+
+## Example :
+* ## `windowSize(1280, 720, 1, 'linear')`
+
+***
+# windowPos
+## windowPos(x:Float, y:Float, duration:Float, ease:String)
+Changes Game Window's Position With specific X, Y ,Duration and Ease.
+* `X - Game Window's X Pos (Width)`
+* `Y - Game Window's Y Pos (Height)`
+* `duration - Speed Of How Fast is Tween is gonna be`
+* `ease - Tween Ease`
+
+## Example :
+* ## `windowPos(1280, 720, 1, 'linear')`
+
+***
+# resetWindow
+## resetWindow(size:Bool, pos:Bool, duration:Float, ease:String)
+Changes Game Window's Position And Size To Default
+* `size - Change Size Of Window To Default (True,False)`
+* `pos - Change Pos Of Window To Default (True,False)`
+* `duration - Speed Of How Fast is Tween is gonna be`
+* `ease - Tween Ease`
+
+## Example :
+* ## `resetWindow(true, false, 1, 'linear') (only sets size to default)`

@@ -51,6 +51,16 @@ Changes Game Window's Size With specific Width, Height ,Duration and Ease.
 ## Example :
 * ## `windowSize(1280, 720, 1, 'linear')`
 
+# windowSizeX
+Similar to windowSize but it only changes the width of the window
+## Example : 
+* ## `windowSizeX(1280, 1, "linear")`
+
+# windowSizeY
+Similar to windowSize but it only changes the height of the window
+## Example : 
+* ## `windowSizeY(720, 1, "linear")`
+
 ***
 # windowPos
 ## windowPos(x:Float, y:Float, duration:Float, ease:String)
@@ -62,6 +72,16 @@ Changes Game Window's Position With specific X, Y ,Duration and Ease.
 
 ## Example :
 * ## `windowPos(1280, 720, 1, 'linear')`
+
+# windowPosX
+Similar to windowPos but it only changes the X position of the window
+## Example : 
+* ## `windowPosX(1280, 1, "linear")`
+
+# windowPosY
+Similar to windowPos but it only changes the Y position of the window
+## Example : 
+* ## `windowPosY(720, 1, "linear")`
 
 ***
 # resetWindow
